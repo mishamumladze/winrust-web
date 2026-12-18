@@ -43,7 +43,7 @@ The site runs at `http://127.0.0.1:3000`. Without a token GitHub allows only 60 
 app/                       routes: home, features, performance, download, changelog, contributors
   changelog/[tag]/         one indexable page per release, ISR
   sitemap.ts robots.ts     SEO routes
-components/ui/             navbar, footer, buttons, copy/download buttons, breadcrumbs, release notes, …
+components/ui/             navbar, footer, buttons, copy/download buttons, release notes, …
 components/home/           interactive component index and looks palette rail
 components/changelog/       searchable release archive
 components/performance/     benchmark and background-load tables

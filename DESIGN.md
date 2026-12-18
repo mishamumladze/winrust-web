@@ -51,7 +51,7 @@ Display sizes are fluid with `clamp()` and cap at 5.85rem on the home hero. Mobi
 - `Navbar`: 72px sticky bone bar, 1px bottom rule, logo + four text links + Download. Active link is marked by a 2px rust underline (`NavLinks`).
 - `MobileNav`: Radix Dialog sheet from the right on night, large Archivo links, full-width Download, GitHub/Discord.
 - `Footer`: night ground, brand + tagline + Download/Discord, three link columns, legal/disclaimer row.
-- `Breadcrumbs`, `Screenshot` (AVIF/WebP `<picture>` with generated widths), `ReleaseNotes` (sanitized Markdown), `IntlProvider`, `JsonLd`.
+- `Screenshot` (AVIF/WebP `<picture>` with generated widths), `ReleaseNotes` (sanitized Markdown), `IntlProvider`, `JsonLd`.
 - Page-specific interactive blocks live outside `ui`: `components/home/feature-index` (ruled list + screenshot preview crossfade, Motion), `components/home/looks-rail` (Radix Tabs rendered in each look's own palette), `components/changelog/changelog-explorer` (deferred search filtering).
 
 ## Motion
@@ -83,4 +83,5 @@ Display sizes are fluid with `clamp()` and cap at 5.85rem on the home hero. Mobi
 - Contrast: body/captions muted on bone, paper on night, paper/70+ on night, paper on rust all ≥4.5:1 for body text; large display numerals exceed 3:1. Do not lighten `muted` or `paper/50` text used for body copy.
 - Spacing: utility spacing wins over element resets because all custom CSS lives in `@layer base`; keep new custom rules in that layer.
 - No horizontal overflow from 320px up on any page; wide tables live in `.scroll-x` regions with `tabIndex={0}`; avoid `sr-only` spans inside wide table headers (their absolute position can widen the document).
-- Every page has one `h1`, semantic landmarks, breadcrumb nav, and working focus order. Interactive previews are marked `aria-hidden` when they duplicate link text.
+- Every page has one `h1`, semantic landmarks, and working focus order. Interactive previews are marked `aria-hidden` when they duplicate link text.
+- **No breadcrumbs and no eyebrow labels above page titles.** Headers begin directly with the `h1` (and its supporting lede). Breadcrumb JSON-LD stays in structured data for search engines, but never renders as a visible row.
