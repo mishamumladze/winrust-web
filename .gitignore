@@ -1,0 +1,16 @@
+node_modules
+.env*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+.stitch-key
+*.tsbuildinfo
+.next
+next-env.d.ts
+/dist/
+.vinext/
+.cloudflare/
+test-results/
+playwright-report/
+.impeccable/
+
