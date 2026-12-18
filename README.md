@@ -90,7 +90,11 @@ pnpm run deploy   # builds and deploys the site Worker
 If the Worker does not exist yet, `cf deploy` requires the secret on the first upload:
 `pnpm exec cf deploy --prebuilt --secrets-file .dev.vars` (done once after `vinext-cloudflare deploy` has built the output). Later deploys simply run `pnpm run deploy`.
 
-Cloudflare Workers Builds can be connected to the GitHub repo with build command `pnpm build` and deploy command `pnpm run deploy` (plus a separate response-store deploy when its config changes). The Worker needs `GITHUB_TOKEN` in its runtime secrets for live GitHub data.
+**GitHub Actions:** copy `.github/ci.yml.example` to `.github/workflows/ci.yml` to run typecheck, tests and a production build on every push and pull request. Pushing a workflow file needs a GitHub token with the `workflow` scope.
+
+**Workers Builds:** in the Cloudflare dashboard, open Workers Builds → Connect and choose the GitHub repository (production branch `main`, build command `pnpm build`, deploy command `pnpm run deploy`). Connecting a repository requires the one-time Cloudflare GitHub App authorization. The Worker runtime needs `GITHUB_TOKEN` set as a secret for live GitHub data; the repository connection handles builds and deploys.
+
+The site is live at `https://winrust.dev`; the first deployment was made from this workspace with `pnpm run deploy`.
 
 ## Assets and attribution
 
@@ -102,3 +106,5 @@ Cloudflare Workers Builds can be connected to the GitHub repo with build command
 ## Tests
 
 `pnpm check` runs TypeScript and 19 Vitest tests covering release-note language splitting, release summaries, manifest hash parsing, and contributor merging/sorting. `vitest.config.ts` is separate from `vite.config.ts` so tests never boot the Cloudflare plugins.
+
+Accessibility was checked with axe-core (WCAG 2.0/2.1 A + AA) on nine page templates at 1440px and 390px with zero violations. Layout was scanned for horizontal overflow from 320px upward.
