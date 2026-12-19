@@ -88,6 +88,9 @@ describe("mergeContributors and sortContributors", () => {
 
   it("recognises maintainers by login or note", () => {
     expect(isMaintainer("lemxy")).toBe(true);
+    expect(isMaintainer("valkyrieos")).toBe(true);
+    expect(isMaintainer("mishamumladze")).toBe(true);
+    expect(isMaintainer("theguy000")).toBe(true);
     expect(isMaintainer("someone", "Project maintainer; #1")).toBe(true);
     expect(isMaintainer("2sulraw", "#180 a fix")).toBe(false);
   });

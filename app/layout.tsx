@@ -10,6 +10,7 @@ import { Footer } from "@/components/ui/footer";
 import { IntlProvider } from "@/components/ui/intl-provider";
 import { Navbar } from "@/components/ui/navbar";
 import { site } from "@/lib/site";
+import { themeInitScript } from "@/lib/theme";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -56,9 +57,12 @@ export const metadata: Metadata = {
     images: [site.defaultOgImage],
   },
   icons: {
-    icon: [{ url: "/favicon.ico", sizes: "any" }],
+    icon: [
+      { url: "/brand/winrust-logo.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
     shortcut: "/favicon.ico",
-    apple: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
   robots: {
     index: true,
@@ -68,7 +72,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#f2ede3",
-  colorScheme: "light",
+  colorScheme: "light dark",
   width: "device-width",
   initialScale: 1,
 };
@@ -77,8 +81,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   const t = getTranslations("components.navbar");
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className="bg-bone text-ink antialiased">
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <IntlProvider locale={locale} messages={messages}>
           <a className="skip-link" href="#main-content">
             {t("skip")}

@@ -8,6 +8,7 @@ import { DownloadButton } from "@/components/ui/download-button";
 import { Icon } from "@/components/ui/icon";
 import { Logo } from "@/components/ui/logo";
 import { NavLinks } from "@/components/ui/nav-links";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { site } from "@/lib/site";
 
 export function MobileNav() {
@@ -29,22 +30,25 @@ export function MobileNav() {
       </Dialog.Trigger>
 
       <Dialog.Portal>
-        <Dialog.Overlay className="nav-overlay fixed inset-0 z-50 bg-ink/60" />
+        <Dialog.Overlay className="nav-overlay fixed inset-0 z-50 bg-night/70" />
         <Dialog.Content className="nav-sheet on-dark fixed inset-y-0 right-0 z-50 flex w-[min(100%,26rem)] flex-col overflow-y-auto bg-night p-6 text-paper shadow-[-18px_0_50px_rgba(0,0,0,0.28)] outline-none sm:p-8">
           <Dialog.Title className="sr-only">{t("menuTitle")}</Dialog.Title>
           <Dialog.Description className="sr-only">{t("menuTitle")}</Dialog.Description>
 
           <div className="flex items-center justify-between gap-4">
             <Logo href="/" label={t("homeLabel")} tone="paper" />
-            <Dialog.Close asChild>
-              <button
-                aria-label={t("menuClose")}
-                className="inline-flex size-11 items-center justify-center rounded-xs border border-paper/25 text-paper transition-colors hover:border-paper hover:bg-paper hover:text-ink"
-                type="button"
-              >
-                <Icon name="x" size={20} />
-              </button>
-            </Dialog.Close>
+            <div className="flex items-center gap-2">
+              <ThemeToggle onDark />
+              <Dialog.Close asChild>
+                <button
+                  aria-label={t("menuClose")}
+                  className="inline-flex size-11 items-center justify-center rounded-xs border border-paper/25 text-paper transition-colors hover:border-paper hover:bg-paper hover:text-ink"
+                  type="button"
+                >
+                  <Icon name="x" size={20} />
+                </button>
+              </Dialog.Close>
+            </div>
           </div>
 
           <nav aria-label={t("navLabel")} className="mt-10">

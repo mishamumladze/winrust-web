@@ -15,7 +15,7 @@ Windows power users, developers and tinkerers who want a faster, lighter shell a
 - Every product claim, benchmark, version, date, file size, hash, download count and contributor comes from the WinRust repository/GitHub live data. No invented features, ratings, reviews or telemetry claims.
 - Downloads always go to GitHub Releases. Totals labelled “WinRust.exe downloads” count only that asset across releases.
 - Only English ships today. Visible copy lives in `messages/en.json` under `pages.*` and `components.*`; no Russian is authored until the maintainer's translation tool supplies it.
-- Real WinRust screenshots and the existing logo/favicon are used unchanged; no custom icons (Lucide + Simple Icons only).
+- Real WinRust screenshots and the adaptive WinRust logo are used unchanged; no custom icons (Lucide + Simple Icons only).
 - Benchmark caveats stay next to the numbers: one machine, one run, orders of magnitude.
 - The site is official; `winrust.com` is not. www redirects to the apex `winrust.dev`.
 

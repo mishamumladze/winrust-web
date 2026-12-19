@@ -98,7 +98,7 @@ The site is live at `https://winrust.dev`; the first deployment was made from th
 
 ## Assets and attribution
 
-- Logo, favicon and product screenshots come from [Lemxy/WinRust](https://github.com/Lemxy/WinRust) (`public/brand/winrust-logo.svg`, `app/favicon.ico`, `public/screenshots/*.webp`). They are used unchanged.
+- The adaptive logo mark comes from [Lemxy/WinRust](https://github.com/Lemxy/WinRust) (`public/brand/winrust-logo.svg`) and is used for the site header/footer, favicon, Apple touch icon, web manifest and OG cards. Product screenshots come from the same repository (`public/screenshots/*.webp`).
 - Theme palette values in `content/looks.ts` are taken from `common/src/style.rs` (`PALS`) in the WinRust repository.
 - UI icons: Lucide. Brand icons: Simple Icons. Fonts: Archivo, IBM Plex Sans, IBM Plex Mono via Fontsource (self-hosted, OFL).
 - Benchmark figures and product claims come from the WinRust README; keep caveats next to the numbers when editing.
