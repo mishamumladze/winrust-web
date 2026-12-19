@@ -23,7 +23,7 @@ export type MergedContributor = {
   inContributorsApi: boolean;
 };
 
-const MAINTAINER_LOGINS = new Set(["lemxy", "valkyrieos"]);
+const MAINTAINER_LOGINS = new Set(["lemxy", "valkyrieos", "mishamumladze"]);
 
 /**
  * CONTRIBUTORS.md is the project's fuller credit record: it includes people whose work
