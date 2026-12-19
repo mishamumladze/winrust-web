@@ -30,10 +30,11 @@ type Shortcut = { keys: string; label: string };
 type Command = { code: string; label: string };
 
 const screenshotFrames = {
-  taskbar: "",
+  taskbar: "max-w-5xl",
   explorer: "max-w-5xl",
-  run: "max-w-3xl",
   taskManager: "max-w-6xl",
+  settings: "max-w-5xl",
+  notepad: "max-w-3xl",
 } as const;
 
 export function generateStaticParams() {
@@ -152,6 +153,22 @@ export default async function FeatureDetailPage({ params }: { params: Promise<{ 
                     alt={tShots(feature.screenshot)}
                     name={feature.screenshot}
                     priority
+                    sizes="(min-width: 1440px) 1312px, calc(100vw - 40px)"
+                  />
+                </div>
+                <figcaption className="mt-3.5 flex max-w-[78ch] items-start gap-2.5 text-[0.84rem] leading-relaxed text-muted">
+                  <span aria-hidden="true" className="mt-[0.48rem] size-1.5 shrink-0 bg-rust" />
+                  {tDetail("figureCaption")}
+                </figcaption>
+              </figure>
+            )}
+
+            {feature.extraScreenshot && (
+              <figure className={cn("mt-10", screenshotFrames[feature.extraScreenshot])}>
+                <div className="rounded-xs bg-night p-2 shadow-[0_26px_60px_-34px_rgba(22,21,19,0.55)] sm:p-3">
+                  <Screenshot
+                    alt={tShots(feature.extraScreenshot)}
+                    name={feature.extraScreenshot}
                     sizes="(min-width: 1440px) 1312px, calc(100vw - 40px)"
                   />
                 </div>

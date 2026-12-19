@@ -43,7 +43,7 @@ function Swatch({
 export function LooksRail() {
   const tHome = useTranslations("pages.home.looks");
   const tRail = useTranslations("components.looksRail");
-  const [activeId, setActiveId] = useState(looks[5].id); // Ruby is the look shown in the screenshots
+  const [activeId, setActiveId] = useState(looks[0].id); // Normal is the look shown in the screenshots
 
   return (
     <div className="mt-12">
