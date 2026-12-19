@@ -121,7 +121,7 @@ export default function FeaturesPage() {
             </div>
           ))}
 
-          <div className="mt-12 flex flex-col gap-5 rounded-xs bg-night p-7 text-paper sm:flex-row sm:items-center sm:justify-between sm:p-9">
+          <div className="on-dark mt-12 flex flex-col gap-5 rounded-xs bg-night p-7 text-paper sm:flex-row sm:items-center sm:justify-between sm:p-9">
             <div>
               <h2 className="display-medium text-[1.8rem] text-paper">
                 {tCommon("closing.title")}

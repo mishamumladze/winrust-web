@@ -728,7 +728,10 @@
       "menuTitle": "Navigate",
       "github": "GitHub",
       "discord": "Discord",
-      "navLabel": "Primary"
+      "navLabel": "Primary",
+      "themeToggle": "Toggle color theme",
+      "themeToLight": "Switch to light theme",
+      "themeToDark": "Switch to dark theme"
     },
     "footer": {
       "tagline": "Your Windows, minus the bloat. A native Windows shell replacement written in Rust.",

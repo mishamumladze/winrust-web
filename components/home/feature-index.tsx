@@ -27,7 +27,7 @@ export function FeatureIndex() {
               <Link
                 className={cn(
                   "group grid grid-cols-[auto_1fr_auto] items-start gap-4 px-1 py-5 transition-colors duration-200 sm:items-center sm:gap-5 sm:px-4",
-                  isActive ? "lg:bg-ink" : "lg:hover:bg-paper",
+                  isActive ? "lg:bg-invert" : "lg:hover:bg-paper",
                 )}
                 href={`/features/${feature.slug}`}
                 onFocus={() => setActiveSlug(feature.slug)}
@@ -37,7 +37,7 @@ export function FeatureIndex() {
                   className={cn(
                     "mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-xs border transition-colors duration-200 sm:mt-0",
                     isActive
-                      ? "border-rust bg-rust text-paper lg:border-rust-bright/30 lg:bg-rust-bright/10 lg:text-rust-bright"
+                      ? "border-rust bg-rust text-paper lg:border-rust-on-invert/30 lg:bg-rust-on-invert/10 lg:text-rust-on-invert"
                       : "border-line-strong text-ink group-hover:border-ink",
                   )}
                 >
@@ -49,7 +49,7 @@ export function FeatureIndex() {
                     <span
                       className={cn(
                         "font-display text-[1.45rem] leading-tight font-bold tracking-[-0.03em] [font-stretch:106%] transition-colors sm:text-[1.7rem]",
-                        isActive ? "lg:text-paper" : "text-ink",
+                        isActive ? "lg:text-on-invert" : "text-ink",
                       )}
                     >
                       {tFeatures(`${feature.messageKey}.name`)}
@@ -57,7 +57,7 @@ export function FeatureIndex() {
                     <span
                       className={cn(
                         "font-mono text-[0.66rem] tracking-[0.05em] uppercase transition-colors",
-                        isActive ? "text-muted lg:text-paper/60" : "text-muted",
+                        isActive ? "text-muted lg:text-on-invert/60" : "text-muted",
                       )}
                     >
                       {feature.plugin}
@@ -66,7 +66,7 @@ export function FeatureIndex() {
                   <span
                     className={cn(
                       "mt-1.5 block max-w-[46ch] text-[0.94rem] leading-relaxed transition-colors",
-                      isActive ? "text-ink-soft lg:text-paper/75" : "text-ink-soft",
+                      isActive ? "text-ink-soft lg:text-on-invert/75" : "text-ink-soft",
                     )}
                   >
                     {tFeatures(`${feature.messageKey}.tagline`)}
@@ -77,7 +77,7 @@ export function FeatureIndex() {
                   className={cn(
                     "mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-full border transition-colors duration-200 sm:mt-0",
                     isActive
-                      ? "border-rust bg-rust text-paper lg:border-rust-bright lg:bg-rust-bright lg:text-ink"
+                      ? "border-rust bg-rust text-paper lg:border-rust-on-invert lg:bg-rust-on-invert lg:text-on-invert"
                       : "border-line-strong text-ink group-hover:border-ink group-hover:bg-ink group-hover:text-paper",
                   )}
                 >
@@ -90,7 +90,7 @@ export function FeatureIndex() {
       </ul>
 
       <aside aria-hidden="true" className="hidden self-start lg:block">
-        <div className="overflow-hidden rounded-xs border border-night-line bg-night">
+        <div className="on-dark overflow-hidden rounded-xs border border-night-line bg-night">
           <div className="flex h-[25rem] items-center xl:h-[28rem]">
             <AnimatePresence initial={false} mode="wait">
               <motion.div

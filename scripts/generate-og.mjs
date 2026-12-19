@@ -35,7 +35,7 @@ function card({ title, subtitle, meta, theme = "bone" }) {
     body { background: ${bg}; color: ${fg}; font-family: "Plex Sans", sans-serif; padding: 46px 56px 42px; display: flex; flex-direction: column; justify-content: space-between; }
     .top { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid ${line}; padding-bottom: 20px; }
     .brand { display: flex; align-items: center; gap: 14px; font-family: "Archivo"; font-weight: 800; font-stretch: 112%; font-size: 30px; letter-spacing: -0.04em; }
-    .brand img { width: 40px; height: 40px; border-radius: 2px; outline: 1px solid rgba(0,0,0,0.12); }
+    .brand img { width: 40px; height: 40px; }
     .domain { font-family: "Plex Mono"; font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.62; }
     h1 { font-family: "Archivo"; font-weight: 800; font-stretch: 118%; font-size: 86px; line-height: 0.94; letter-spacing: -0.04em; max-width: 1020px; text-wrap: balance; }
     .bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
@@ -132,6 +132,9 @@ const page = await browser.newPage({
 for (const item of cards) {
   const htmlPath = path.join(tmpDir, `${item.file}.html`);
   writeFileSync(htmlPath, item.html);
+  // The logo SVG uses prefers-color-scheme to pick black or white Rust ink.
+  const darkCard = /background: (#15110f|#b7410e)/.test(item.html);
+  await page.emulateMedia({ colorScheme: darkCard ? "dark" : "light" });
   await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle" });
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(250);

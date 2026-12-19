@@ -18,6 +18,9 @@
   --color-night: #15110f;
   --color-night-soft: #211b17;
   --color-night-line: #38302a;
+  --color-invert: #161513;
+  --color-on-invert: #fbf8f2;
+  --color-rust-on-invert: #ff7a45;
   --color-ruby: #8f1d32;
   --color-gold: #d8a13a;
   --color-success: #2d7450;
@@ -41,6 +44,52 @@
     color-scheme: light;
     --shell-gutter: clamp(1.25rem, 4vw, 3.5rem);
     --shell-max: 90rem;
+    --scroll-track: #e5dccf;
+  }
+
+  /* Dark theme: swap the page ground and ink roles, and keep dark plates and rust callouts
+     on their original light-on-dark palette so they read the same in both themes. */
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --scroll-track: #231e1a;
+    --color-bone: #0f0d0c;
+    --color-paper: #181512;
+    --color-ink: #f4efe7;
+    --color-ink-soft: #d3cabf;
+    --color-muted: #a89e91;
+    --color-line: #342d27;
+    --color-line-strong: #564b40;
+    --color-rust: #ff7a45;
+    --color-rust-dark: #ff956b;
+    --color-rust-bright: #ff8a5c;
+    --color-rust-soft: #3a2118;
+    --color-cobalt: #6fb2ff;
+    --color-cobalt-dark: #8fc4ff;
+    --color-cobalt-bright: #8fc4ff;
+    --color-invert: #f4efe7;
+    --color-on-invert: #131110;
+    --color-rust-on-invert: #a63a10;
+  }
+
+  html[data-theme="dark"] .on-dark,
+  html[data-theme="dark"] .on-rust {
+    --color-bone: #f2ede3;
+    --color-paper: #fbf8f2;
+    --color-ink: #161513;
+    --color-ink-soft: #3b3630;
+    --color-muted: #655e54;
+    --color-line: #d3c9b9;
+    --color-line-strong: #a79c8b;
+    --color-rust: #b7410e;
+    --color-rust-dark: #8e2f08;
+    --color-rust-bright: #ff7a45;
+    --color-rust-soft: #e9d3c3;
+    --color-cobalt: #0b5fc5;
+    --color-cobalt-dark: #084a9c;
+    --color-cobalt-bright: #6fb2ff;
+    --color-invert: #161513;
+    --color-on-invert: #fbf8f2;
+    --color-rust-on-invert: #ff7a45;
   }
 
   * {
@@ -50,7 +99,7 @@
   html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
-    scrollbar-color: var(--color-rust) #e5dccf;
+    scrollbar-color: var(--color-rust) var(--scroll-track);
     scrollbar-width: thin;
   }
 
@@ -84,12 +133,28 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #e5dccf;
+    background: var(--scroll-track);
   }
 
   ::-webkit-scrollbar-thumb {
     background: var(--color-rust);
-    border: 2px solid #e5dccf;
+    border: 2px solid var(--scroll-track);
+  }
+
+  .theme-icon {
+    display: inline-flex;
+  }
+
+  .theme-icon-dark {
+    display: none;
+  }
+
+  html[data-theme="dark"] .theme-icon-light {
+    display: none;
+  }
+
+  html[data-theme="dark"] .theme-icon-dark {
+    display: inline-flex;
   }
 
   :focus-visible {
