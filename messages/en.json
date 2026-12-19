@@ -780,6 +780,7 @@
     "screenshots": {
       "taskbar": "WinRust desktop in the Normal theme: a dark bar along the top with app icons, CPU and memory widgets, and a clean Windows 11 wallpaper.",
       "explorer": "Rust Explorer in the Normal theme showing tabs, Quick Access, drives and a tidy project folder.",
+      "search": "Rust Search in Run mode in the Normal theme, showing recent commands including winver, control, cmd, powershell and regedit, with keyboard hints along the bottom.",
       "taskManager": "WinRust Task Manager in the Normal theme showing the Performance page with CPU graph, memory, disks, Ethernet and GPU.",
       "settings": "WinRust Settings in the Normal theme with cards for Display, Sound, Power & storage, Network, Bluetooth, Apps, Windows Update, Personalization, Right-click menu, Security and About.",
       "notepad": "WinRust Notepad in the Normal theme showing a demo notes file and tabs."

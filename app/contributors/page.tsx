@@ -110,8 +110,8 @@ export default async function ContributorsPage() {
                 <li
                   className={cn(
                     "flex items-start gap-5 border-b border-line py-7",
-                    index === 0 && "md:pr-10",
-                    index === 1 && "md:border-l md:border-line md:pl-10",
+                    index % 2 === 0 && "md:pr-10",
+                    index % 2 === 1 && "md:border-l md:border-line md:pl-10",
                   )}
                   key={person.login}
                 >
@@ -138,11 +138,6 @@ export default async function ContributorsPage() {
                         {t("maintainers.role")}
                       </span>
                     </div>
-                    {person.note && (
-                      <p className="mt-2 max-w-[52ch] text-[0.93rem] leading-relaxed text-ink-soft">
-                        {person.note}
-                      </p>
-                    )}
                     <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.82rem] text-muted">
                       {person.contributions !== null && (
                         <span className="font-mono tabular">
