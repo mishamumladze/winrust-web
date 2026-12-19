@@ -5,10 +5,11 @@ import path from "node:path";
 // Source screenshots come from the WinRust repository (docs/screenshots).
 // Keep the originals in public/screenshots and write responsive variants beside them.
 const screenshots = [
-  { name: "taskbar", widths: [640, 1000, 1400, 2000] },
-  { name: "explorer", widths: [480, 800, 1157] },
-  { name: "run", widths: [400, 795] },
-  { name: "task-manager", widths: [640, 1000, 1500, 2000] },
+  { name: "taskbar", widths: [640, 1000, 1400, 1680] },
+  { name: "explorer", widths: [480, 800, 1058] },
+  { name: "task-manager", widths: [640, 1000, 1402] },
+  { name: "settings", widths: [480, 800, 1100] },
+  { name: "notepad", widths: [400, 640, 860] },
 ];
 
 const outputDir = path.join("public", "screenshots");

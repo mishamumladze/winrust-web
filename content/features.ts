@@ -23,6 +23,7 @@ export type Feature = {
   icon: FeatureIcon;
   accent: "rust" | "cobalt" | "ink";
   screenshot?: ScreenshotName;
+  extraScreenshot?: ScreenshotName;
   sourcePath: string;
   optional?: boolean;
 };
@@ -52,7 +53,6 @@ export const features: Feature[] = [
     plugin: "rust-search",
     icon: "search",
     accent: "rust",
-    screenshot: "run",
     sourcePath: "plugins/rust-search",
   },
   {
@@ -78,6 +78,8 @@ export const features: Feature[] = [
     plugin: "wintools + rust-settings",
     icon: "wrench",
     accent: "rust",
+    screenshot: "settings",
+    extraScreenshot: "notepad",
     optional: true,
     sourcePath: "plugins/wintools",
   },

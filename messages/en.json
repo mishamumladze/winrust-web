@@ -12,7 +12,7 @@
         "primaryCta": "Download WinRust for Windows",
         "secondaryCta": "Try it for 15 minutes",
         "secondaryNote": "Runs from a temporary folder. Nothing is installed.",
-        "figureCaption": "Ruby look with the stock taskbar hidden. Bar settings open on the left; the real taskbar runs along the bottom."
+        "figureCaption": "The Normal look on a clean Windows 11 desktop: the bar along the top with app icons, CPU and memory widgets, tray and clock."
       },
       "index": {
         "title": "The parts of Windows you touch every day.",
@@ -33,7 +33,7 @@
         "appliesNote": "A chosen look applies at once across the bar, Rust Explorer and the search card.",
         "items": {
           "normal": {
-            "description": "Graphite surfaces with system blue. The familiar Windows 11 posture, at the bottom of the screen."
+            "description": "Graphite surfaces with system blue. The familiar Windows 11 posture."
           },
           "terminal": {
             "description": "Green on black, monospace and square corners. The shell as a console."
@@ -48,7 +48,7 @@
             "description": "Warm ivory and gold, with faint low-poly triangles behind the bar and its panels."
           },
           "ruby": {
-            "description": "Deep garnet with a bright ruby accent and a soft gloss. The look in the screenshots on this site."
+            "description": "Deep garnet with a bright ruby accent and a soft gloss."
           },
           "win98": {
             "description": "Classic grey, navy accents, square corners and Tahoma. Colours, corners and font only — no 3D bevels yet."
@@ -778,10 +778,11 @@
       "source": "Source on GitHub"
     },
     "screenshots": {
-      "taskbar": "WinRust Ruby theme on a Windows 11 desktop: the bar settings window open on the left and the taskbar running along the bottom with the stock taskbar hidden.",
-      "explorer": "Rust Explorer in the Ruby theme showing the C: drive, with tabs, the familiar left navigation pane and columns for name, date modified, type and size.",
-      "run": "Rust Search in Run mode showing recent commands including control, taskmgr, regedit and powershell, with keyboard hints along the bottom.",
-      "taskManager": "WinRust Task Manager showing the Processes page with CPU, memory, disk, network and GPU columns and a context menu open on the right."
+      "taskbar": "WinRust desktop in the Normal theme: a dark bar along the top with app icons, CPU and memory widgets, and a clean Windows 11 wallpaper.",
+      "explorer": "Rust Explorer in the Normal theme showing tabs, Quick Access, drives and a tidy project folder.",
+      "taskManager": "WinRust Task Manager in the Normal theme showing the Performance page with CPU graph, memory, disks, Ethernet and GPU.",
+      "settings": "WinRust Settings in the Normal theme with cards for Display, Sound, Power & storage, Network, Bluetooth, Apps, Windows Update, Personalization, Right-click menu, Security and About.",
+      "notepad": "WinRust Notepad in the Normal theme showing a demo notes file and tabs."
     },
     "featureIndex": {
       "hint": "Select a component to preview it here.",
