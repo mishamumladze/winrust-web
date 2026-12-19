@@ -32,6 +32,7 @@ type Command = { code: string; label: string };
 const screenshotFrames = {
   taskbar: "max-w-5xl",
   explorer: "max-w-5xl",
+  search: "max-w-3xl",
   taskManager: "max-w-6xl",
   settings: "max-w-5xl",
   notepad: "max-w-3xl",

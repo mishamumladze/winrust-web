@@ -53,6 +53,7 @@ export const features: Feature[] = [
     plugin: "rust-search",
     icon: "search",
     accent: "rust",
+    screenshot: "search",
     sourcePath: "plugins/rust-search",
   },
   {

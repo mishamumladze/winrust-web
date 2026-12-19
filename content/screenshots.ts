@@ -13,6 +13,13 @@ export const screenshots = {
     widths: [480, 800, 1058],
     fallbackWidth: 1058,
   },
+  search: {
+    file: "search",
+    width: 680,
+    height: 470,
+    widths: [400, 680],
+    fallbackWidth: 680,
+  },
   taskManager: {
     file: "task-manager",
     width: 1402,
