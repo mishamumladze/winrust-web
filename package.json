@@ -1,67 +1,19 @@
 {
-  "name": "winrust-web",
-  "version": "0.1.0",
+  "name": "winrust.dev",
+  "version": "2.0.0",
   "private": true,
+  "type": "module",
   "packageManager": "pnpm@12.15.0",
   "engines": {
     "node": ">=22"
   },
-  "dependencies": {
-    "@cloudflare/workers-response-store": "^1.2.1",
-    "@fontsource-variable/archivo": "^5.3.1",
-    "@fontsource-variable/ibm-plex-sans": "^5.3.1",
-    "@fontsource/ibm-plex-mono": "^5.3.2",
-    "@icons-pack/react-simple-icons": "^13.16.0",
-    "@vinext/cloudflare": "^1.5.1",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "lucide-react": "^1.94.0",
-    "motion": "^15.0.3",
-    "next-intl": "^4.17.4",
-    "octokit": "^5.0.7",
-    "radix-ui": "^1.9.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "react-markdown": "^10.1.0",
-    "react-server-dom-webpack": "^19.3.1",
-    "rehype-sanitize": "^6.0.0",
-    "remark-gfm": "^4.0.1",
-    "sonner": "^2.0.8",
-    "tailwind-merge": "^3.7.3",
-    "vinext": "^1.4.9",
-    "zod": "^4.6.7"
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "deploy": "cf deploy ./site",
+    "deploy:dry": "cf deploy ./site --dry-run"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.1",
-    "@cloudflare/vite-plugin": "^2.1.1",
-    "@playwright/test": "^1.66.0",
-    "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.12",
-    "@types/react": "^19.3.4",
-    "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
-    "@vitejs/plugin-rsc": "^0.5.41",
-    "cf": "^1.1.0",
-    "prettier": "^3.10.3",
-    "schema-dts": "^2.1.0",
-    "sharp": "^0.35.6",
-    "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
-    "vitest": "^5.1.2"
-  },
-  "type": "module",
-  "scripts": {
-    "dev": "vite dev",
-    "build": "vite build",
-    "start": "vite preview",
-    "deploy": "vinext-cloudflare deploy",
-    "deploy:response-store": "cf deploy --prebuilt --mode production --worker winrust-web-response-store",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "check": "pnpm typecheck && pnpm test",
-    "images": "node scripts/generate-images.mjs",
-    "og": "node scripts/generate-og.mjs",
-    "format": "prettier --write ."
+    "cf": "^1.1.0"
   }
 }

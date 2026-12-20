@@ -1,3 +1,0 @@
-# Copy this file to .dev.vars for local development and `cf deploy`.
-# Use a read-only token for the public Lemxy/WinRust repository. Never commit the real value.
-GITHUB_TOKEN=github_pat_replace_me
