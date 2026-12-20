@@ -2,7 +2,7 @@
 
 A clean-slate holding page for **winrust.dev**, replacing the previous WinRust site.
 
-The site is a single static page: no JavaScript, no trackers, no external requests, and no build step. It adapts to light/dark mode and includes a matching 404 page.
+The site is a single static page: no first-party JavaScript, no build step, and no external assets. It adapts to light/dark mode and includes a matching 404 page. (Cloudflare's zone-level Web Analytics beacon is allowed by the CSP if it is enabled on the zone.)
 
 ## Stack
 
@@ -63,6 +63,6 @@ The old `winrust-web-response-store` Worker and its R2 bucket are no longer used
 - Page copy: `site/index.html` and `site/404.html`
 - Colors, type, spacing, motion: CSS custom properties at the top of `site/styles.css`
 - Social card: replace `site/og.png` (1200×630)
-- If you add analytics, forms, or scripts later, update the Content-Security-Policy in `site/_headers` — scripts are blocked by default (`script-src 'none'`).
+- If you add analytics, forms, or scripts later, update the Content-Security-Policy in `site/_headers` — scripts are restricted to self plus Cloudflare Insights right now.
 
 The previous WinRust website remains available in Git history, but its routes, assets, data, and dependencies have been removed from the current tree.
